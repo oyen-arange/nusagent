@@ -1,0 +1,16 @@
+{
+  "name": "nusagent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NUSAgent — Artificial Intelligence Platform (agen koding AI)",
+  "license": "MIT",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build -w @nusagent/core",
+    "build:cli": "cargo build --release --manifest-path cli-rs/Cargo.toml",
+    "test": "npm test -w @nusagent/core && cargo test --manifest-path cli-rs/Cargo.toml",
+    "serve": "node packages/core/dist/server.js",
+    "tui": "node packages/core/dist/cli.js",
+    "desktop": "cd src-tauri && cargo tauri dev"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@nusagent/core",
+  "version": "0.1.0",
+  "description": "NUSAgent core: agent loop, skills, memory, MCP, browser",
+  "type": "module",
+  "bin": { "nusagent-node": "dist/cli.js" },
+  "scripts": {
+    "build": "tsc -p .",
+    "dev": "tsc -p . --watch",
+    "start": "node dist/cli.js",
+    "serve": "node dist/server.js",
+    "test": "npm run build && node test/smoke.mjs"
+  },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" },
+  "engines": { "node": ">=20" }
+}

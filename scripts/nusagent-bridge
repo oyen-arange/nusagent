@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# Pembungkus untuk bridge/dashboard:  scripts/nusagent-bridge "tujuan"   |   scripts/nusagent-bridge --version
+# Tidak ada konfirmasi interaktif di mode ini, jadi tool write/edit/bash otomatis diizinkan.
+# Matikan dengan: NUSAGENT_AUTO_APPROVE=0
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+export NUSAGENT_AUTO_APPROVE="${NUSAGENT_AUTO_APPROVE:-1}"
+exec node "$DIR/packages/core/dist/run.js" "$@"

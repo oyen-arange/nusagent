@@ -1,0 +1,9 @@
+{
+  "provider": "openai",
+  "baseUrl": "https://api.openai.com/v1",
+  "model": "gpt-4o-mini",
+  "skills": { "kitesurf": true, "clarify": true, "mcp": true },
+  "mcp": {
+    "filesystem": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "."] }
+  }
+}
